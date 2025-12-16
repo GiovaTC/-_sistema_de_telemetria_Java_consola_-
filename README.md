@@ -3,6 +3,8 @@
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/7d101325-b15c-443c-857f-d2ebe3af385f" />  
 
+<img width="2556" height="1079" alt="image" src="https://github.com/user-attachments/assets/5eef26c7-9065-4586-990d-a3f33470494d" /> 
+
 Solución completa, profesional y lista para ejecutar en **IntelliJ IDEA**, que implementa un programa de **telemetría en Java (consola)** con persistencia en **Oracle Database 19c** mediante **Stored Procedure**.
 
 La solución está estructurada para uso **académico o empresarial básico** de telemetría (sensores simulados), siguiendo buenas prácticas de **separación lógica**, **control de errores** y **compatibilidad con Oracle**.
